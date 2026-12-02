@@ -1,4 +1,4 @@
-# Magic Flower 🌸
+# Magic Flower 
 
 A word guessing game written in Python for COMP115 Project 2, by Anahita Jangodaz.
 
