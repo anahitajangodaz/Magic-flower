@@ -6,7 +6,7 @@ Guess the secret word one letter at a time. Every wrong letter draws one petal o
 
 ## How to run
 
-1. Install Python from [python.org](https://www.python.org/downloads/).
+1. Install Python from [python.org](https://www.python.org/downloads/) or Coddy Tech Turtle panel.
 2. Download `magic_flower.py`.
 3. Open it in IDLE and press **F5**, or run this in a terminal:
 
